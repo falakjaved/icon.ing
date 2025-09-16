@@ -6,7 +6,7 @@ export default function Home() {
       <h2 className="text-4xl font-extrabold text-blue-700">
         Crafting Clean & Modern Web Experiences 
       </h2>
-      <p className="text-white-600 max-w-xl">
+      <p className="text-whitefile-600 max-w-xl">
         A minimal Next.js + Tailwind setup designed to be clean, fast, and developer-friendly. 
         Built with  by Falak.
       </p>
